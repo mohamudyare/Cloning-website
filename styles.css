@@ -1,0 +1,530 @@
+@import url('https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,100..900;1,100..900&family=Heebo:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+         font-family: "Anybody", sans-serif;
+         background-color: #dfdfd8;
+}
+
+img{
+       width: 100%;
+}
+
+
+.Container{
+             width: min(90% , 1120px);
+             margin-inline: auto;
+}
+
+header{
+        background-color: #fafaf6;
+        height: 4.5rem;
+        position: sticky;
+        top: 0;
+        width: 100%;
+}
+
+
+.Desktop-menu{
+               display: flex;
+               justify-content: space-between;
+               align-items: center;
+               height: 100%;
+               padding: 20px;
+}
+
+
+.menu-link{
+            display: flex;
+            gap: 2rem;
+            justify-content: space-between;
+           
+}
+
+
+.menu-link li{
+                list-style: none;
+}
+
+
+.menu-link li a{
+        text-decoration: none;
+        font-size: 1.5rem;
+        color:#2b2b2b;
+        font-weight: 500;
+
+}
+
+.menu-link li a:hover{
+                    color: #5f6ad4;
+}
+
+
+.Desktop-menu h1{
+                font-size: 1.5625rem;
+                font-weight: 700;
+}
+
+
+
+.mobile-menu-action{
+                        display: flex;
+                        flex-direction: column;
+                        gap: 10px;
+                        width: 80%;
+                
+}
+
+
+
+.btn-primary, .btn-secondary{
+                display: inline-block;
+                text-decoration: none;
+                text-align: center;
+                background-color: #5f6ad4;
+                color:white;
+                padding: 20px;
+                margin: 5px;
+                border-radius: 5px; 
+                font-size: 1.25rem;  
+                        
+}
+
+
+.btn-secondary{
+                background-color: transparent;
+                border: 1.2px solid white;
+}
+
+
+
+.hamburger{
+                display: none;
+}
+
+
+
+.mobile-menu{
+                display: none;
+}
+
+
+
+
+
+.hero{
+       height: calc(100vh - 4.5rem);
+       background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)) , url("https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-min-an-1234035.jpg") bottom/cover no-repeat;
+       display: flex;
+       justify-content: center;
+}
+
+
+
+.hero .container {
+                     display: flex;
+                     flex-direction: column;
+                     justify-content: center;
+                     align-items: center;
+                     gap: 1rem;
+}
+
+
+
+.hero .container h1{
+                     font-size: 5rem;
+                     font-weight: 400;
+                     color: white;
+                     text-transform: uppercase;
+                     text-align: center;             
+}
+
+
+.btn {
+              padding: 0.9375rem 3.75rem;
+              font-size: 1.40rem;
+              background-color: #5f6ad4;
+              color: white;
+              border: none;
+              border-radius: 0.625rem;
+              cursor: pointer;             
+}
+
+
+.btn:hover{
+       background-color: #fafaf6;
+       color: black;
+}
+
+
+
+ .yoga{
+       background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)) , url("https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-lucas-pezeta-2121066.jpg") top/cover no-repeat;
+       height: 90vh;
+       border-radius: 1.5625rem;
+       margin-top: 7rem;
+       display: flex;
+       align-items: flex-end;
+}
+
+
+
+.yoga .content{
+                     display: flex;
+                     flex-direction: column;
+                     justify-content: center;
+                     align-items: center;
+                     max-width: 728px;
+                     margin-inline: auto;
+                     color: white;
+                     margin-bottom: 7rem;
+                     gap: 1.99rem;
+}
+
+
+
+.content h1{
+              font-size: 3.125rem;
+              font-weight: 700;
+              text-align: center;
+}
+
+
+.content p{
+              font-size: 1.5625rem;
+              font-weight: 700;
+              text-align: center;
+}
+
+
+
+.info-box{
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 5rem;
+              margin-block: 6rem;
+}
+
+
+.boxs{
+       display: flex;
+       flex-direction: column;
+       gap: 1.5625rem;
+       /* margin: 0 1.5rem;
+       padding: 0 1.5rem; */
+}
+
+
+.boxs img{
+           border-radius: 1.9375rem;
+           height: 40.1rem;
+}
+
+
+
+
+.boxs h1{
+              font-size:1.875rem;
+              font-weight: 400;
+              color: #2b2b2b;
+}
+
+
+.boxs p{
+       font-size: 1.25rem;
+       font-weight: 400;
+       color: #565252;
+}
+
+
+
+
+.perfect-condition{
+
+                      background: linear-gradient(rgba(233, 232, 232, 0.3),rgba(233, 232, 232,0.3)) , url("https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-andrea-piacquadio-3779750.jpg") center/cover no-repeat;
+                     height: 438px;
+                     display: flex;
+                     justify-content: center;
+                     align-items: center;
+                     background-attachment: fixed;
+}
+
+
+
+
+
+.perfect-condition h2{
+                     color: #2a2a2a;
+                     font-size: 4.125rem;
+                     font-weight: 500;
+                     margin-bottom: 2rem;
+}
+
+
+.perfect-condition p{
+                     color: #2b2b2b;
+                     font-size: 2.125rem;
+                     font-weight: 400;
+                     line-height: 20px;
+}
+
+
+
+
+
+.life-yoga{
+              margin-top: 7rem;
+}
+
+
+.yoga-part{
+              background: url("https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-chermiti-mohamed-3049225.jpg") center/cover no-repeat;
+              height: 80vh;
+              margin-inline: 3rem;
+              border-radius: 1.5625rem;
+              display: flex;
+              justify-content: center;
+}
+
+
+.yoga-part a{
+              font-size: 5rem;
+              font-weight: 400;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              text-decoration: none;
+              color: #5f6ad4;
+}
+
+
+ .para h1{
+              text-align: center;
+              margin-block: 3rem;
+              font-size: 3.124rem;
+              font-weight: 400;
+              color: #2b2b2b;
+              margin-bottom: 3rem;
+}
+
+
+
+
+.last-yogo{
+            background: linear-gradient(rgba(233, 232, 232, 0.3),rgba(233, 232, 232,0.3)) , url("https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-lucas-pezeta-2985098.jpg") center/cover no-repeat;
+            height: 355.188px;
+            margin-top: 5rem;
+            padding-block: 2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+}
+
+
+
+.yoga-box{
+              height: 50%;
+              background-color: #dfdfd8;
+              color: #2b2b2b;
+              border-radius: 1.5rem;
+              border: 2px solid #5f6ad4;
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              padding: 2rem;
+              width: 110rem;
+}
+
+
+
+.yoga-box h2{
+              font-size: 2rem;
+              font-weight: 400;
+}
+
+
+.btn{
+       font-size: 2.25rem;
+       padding: 0.75  3.1875;
+}
+
+
+
+footer{
+       background-color: #2a2a2a;
+       color: white;
+       padding: 2rem;
+       margin-top: 0.3rem;
+}
+
+
+footer .Container p {
+                     font-size: 1.50rem;
+}
+
+
+
+
+
+
+
+
+@media(max-width:768px){
+
+        .Desktop-menu{
+                display: none;
+        }
+
+        header{
+                height: 0;
+        }
+
+        .hamburger{
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    position: absolute; 
+                    top: 7%;
+                    right: 5%; 
+                    background-color: #5f6ad4;  
+                    color: white;
+                    font-size: 1.25rem;
+                    width: 30px;
+                    height: 30px;
+                    border-radius: 50%;
+                
+        }
+
+
+        .mobile-menu{
+                        display: flex;
+                        justify-content: center;
+                        background-color: #2b2b2b;
+                        color: white;
+                        position: fixed;
+                        inset: 0 0 0 0;
+                        transform: translatex(0%); 
+                        /* zero(0%) perecentage markuu yahy soo muuji */
+        }
+
+
+
+         .mobile-menu[data-visible="false"] {
+                             transform: translatex(100%);  
+                             /* 100% markuu yahay waa qari ha soo muujinin  */
+         }
+
+
+
+         .hamburger i[data-visible="true"] {
+                display: block;
+         }
+
+         .hamburger i[data-visible="false"] {
+                display: none;
+         }
+
+
+
+        .Navigation{
+                        display: flex;
+                        align-items: center;
+                        flex-direction: column;
+                        margin-top: 5rem;
+                        gap: 2.5rem;
+                        width: 100%;
+        }
+
+        .menu-link{
+                        display: flex;
+                        align-items: center;
+                        flex-direction: column;
+        }
+
+
+         .menu-link li a {
+                color: white;
+                font-weight: 500;
+         }
+
+
+         .menu-link li a:hover{
+                color: #5f6ad4;
+         }
+
+
+
+         .Navigation h1{
+                font-size: 2.3125rem;
+                font-weight: 700;
+                border-bottom: 1px solid rgba(255, 255, 255 ,0.6);
+                padding: 15px;
+         }
+
+
+         i {
+                z-index: 11111;
+                font-size: 2rem;
+         } 
+         
+         
+
+         .hero{
+                     height: 100vh;
+         }
+
+
+         .hero .container{
+                            margin-bottom: 4rem;
+         }
+
+
+         .hero h1{
+                     font-size: 3.0625rem;
+         }
+
+
+          .yoga .content{
+                            margin-bottom: 2rem;
+          }
+
+         .yoga .content h1{
+                            font-size: 2.125rem;
+         }
+
+
+         .yoga .content p{
+                            font-size: 2.3125rem;
+                            padding: 1rem;
+         }
+
+
+         .info-box{
+              grid-template-columns: 1fr;
+         }
+
+
+         .yoga-box{
+                     flex-direction: column;
+                     height: 70%;
+         }
+
+         .yoga-box h2{
+                      padding: 1rem;
+
+         }
+
+}
+
+
+
+
+
+
+
